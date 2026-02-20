@@ -1,0 +1,19 @@
+import { Outlet } from '@tanstack/react-router';
+import Navbar from './Navbar';
+import Footer from './Footer';
+import CartSidebar from './CartSidebar';
+import BackToTop from './BackToTop';
+
+export default function Layout() {
+  return (
+    <div className="min-h-screen flex flex-col">
+      <Navbar />
+      <main className="flex-1">
+        <Outlet />
+      </main>
+      <Footer />
+      <CartSidebar />
+      <BackToTop />
+    </div>
+  );
+}

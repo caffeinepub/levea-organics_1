@@ -1,0 +1,584 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-sticky-transparent-navbar-that-transitions-to-solid-forest-green-2f5d50-background-on-scroll-include-levea-organics-logo-navigation-links-home-shop-about-contact-with-active-page-highlighting-cart-icon-with-live-item-count-badge-and-mobile-hamburger-menu-with-slide-in-drawer",
+      "featureTitle": "Create sticky transparent navbar that transitions to solid Forest Green (#2F5D50) background on scroll. Include Levea Organics logo, navigation links (Home, Shop, About, Contact) with active page highlighting, cart icon with live item count badge, and mobile hamburger menu with slide-in drawer.",
+      "files": [
+        "frontend/src/components/Navbar.tsx",
+        "frontend/src/hooks/useScrollPosition.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-home-page-hero-section-with-full-width-gradient-background-forest-green-2f5d50-to-cream-f8f6f0-high-quality-hero-product-image-value-proposition-headline-subheadline-primary-shop-now-cta-button-secondary-learn-more-cta-button-and-subtle-parallax-scroll-effect",
+      "featureTitle": "Design Home page hero section with full-width gradient background (Forest Green #2F5D50 to Cream #F8F6F0), high-quality hero product image, value proposition headline, subheadline, primary 'Shop Now' CTA button, secondary 'Learn More' CTA button, and subtle parallax scroll effect.",
+      "files": [
+        "frontend/src/components/HeroSection.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-home-page-trust-badges-section-displaying-four-badges-100-natural-no-chemicals-farm-fresh-and-lab-tested-each-badge-must-include-an-icon-and-descriptive-text-in-a-grid-layout",
+      "featureTitle": "Build Home page trust badges section displaying four badges: '100% Natural', 'No Chemicals', 'Farm Fresh', and 'Lab Tested'. Each badge must include an icon and descriptive text in a grid layout.",
+      "files": [
+        "frontend/src/components/TrustBadges.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-home-page-featured-best-sellers-section-with-responsive-grid-of-4-6-product-cards-each-card-must-display-product-image-name-price-and-add-to-cart-button-with-hover-elevation-effect-and-soft-shadow-include-view-all-button-linking-to-shop-page",
+      "featureTitle": "Create Home page Featured/Best Sellers section with responsive grid of 4-6 product cards. Each card must display product image, name, price, and 'Add to Cart' button with hover elevation effect and soft shadow. Include 'View All' button linking to Shop page.",
+      "files": [
+        "frontend/src/components/FeaturedProducts.tsx",
+        "frontend/src/components/ProductCard.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-home-page-traditional-bilona-process-section-with-interactive-timeline-ui-showing-four-stages-milk-curd-butter-ghee-implement-hover-effects-on-each-stage-to-reveal-additional-details",
+      "featureTitle": "Design Home page Traditional Bilona Process section with interactive timeline UI showing four stages: Milk → Curd → Butter → Ghee. Implement hover effects on each stage to reveal additional details.",
+      "files": [
+        "frontend/src/components/BilonaProcess.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-home-page-why-choose-us-section-with-comparison-layout-highlighting-traditional-methods-organic-ingredients-and-sustainability-practices",
+      "featureTitle": "Build Home page Why Choose Us section with comparison layout highlighting traditional methods, organic ingredients, and sustainability practices.",
+      "files": [
+        "frontend/src/components/WhyChooseUs.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-home-page-customer-testimonials-carousel-slider-displaying-star-ratings-customer-names-photos-and-quotes-implement-smooth-auto-advance-and-manual-navigation-controls",
+      "featureTitle": "Create Home page customer testimonials carousel slider displaying star ratings, customer names, photos, and quotes. Implement smooth auto-advance and manual navigation controls.",
+      "files": [
+        "frontend/src/components/Testimonials.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-home-page-instagram-gallery-section-with-grid-layout-of-sample-product-images-implement-click-to-enlarge-lightbox-functionality",
+      "featureTitle": "Design Home page Instagram gallery section with grid layout of sample product images. Implement click-to-enlarge lightbox functionality.",
+      "files": [
+        "frontend/src/components/InstagramGallery.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-home-page-newsletter-subscription-section-with-email-input-field-subscribe-button-and-privacy-policy-link-implement-form-validation-and-display-success-error-messages-after-submission",
+      "featureTitle": "Build Home page newsletter subscription section with email input field, subscribe button, and privacy policy link. Implement form validation and display success/error messages after submission.",
+      "files": [
+        "frontend/src/components/Newsletter.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-home-page-faq-accordion-section-with-expandable-collapsible-answers-implement-smooth-expand-collapse-animations-and-ensure-only-one-faq-is-open-at-a-time",
+      "featureTitle": "Create Home page FAQ accordion section with expandable/collapsible answers. Implement smooth expand/collapse animations and ensure only one FAQ is open at a time.",
+      "files": [
+        "frontend/src/components/FAQ.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-premium-footer-section-including-levea-organics-logo-copyright-notice-navigation-links-contact-information-phone-email-and-social-media-icons-with-hover-animations-footer-must-be-consistent-across-all-pages",
+      "featureTitle": "Design premium footer section including Levea Organics logo, copyright notice, navigation links, contact information (phone, email), and social media icons with hover animations. Footer must be consistent across all pages.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-shop-page-with-responsive-product-grid-displaying-all-available-products-implement-category-filtering-with-checkboxes-or-buttons-price-range-slider-and-sorting-options-price-low-to-high-price-high-to-low-newest",
+      "featureTitle": "Build Shop page with responsive product grid displaying all available products. Implement category filtering with checkboxes or buttons, price range slider, and sorting options (Price: Low to High, Price: High to Low, Newest).",
+      "files": [
+        "frontend/src/pages/Shop.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-shop-page-live-search-functionality-with-instant-filtering-as-user-types-search-should-match-product-names-and-descriptions",
+      "featureTitle": "Create Shop page live search functionality with instant filtering as user types. Search should match product names and descriptions.",
+      "files": [
+        "frontend/src/pages/Shop.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-shop-page-wishlist-toggle-ui-heart-icon-on-each-product-card-wishlist-state-must-persist-in-localstorage",
+      "featureTitle": "Implement Shop page wishlist toggle UI (heart icon) on each product card. Wishlist state must persist in localStorage.",
+      "files": [
+        "frontend/src/components/ProductCard.tsx",
+        "frontend/src/hooks/useWishlist.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-product-detail-modal-with-high-resolution-zoomable-product-image-product-name-price-detailed-description-quantity-selector-with-increment-decrement-buttons-and-add-to-cart-button-modal-must-open-with-smooth-fade-animation-and-include-close-button",
+      "featureTitle": "Build product detail modal with high-resolution zoomable product image, product name, price, detailed description, quantity selector with increment/decrement buttons, and 'Add to Cart' button. Modal must open with smooth fade animation and include close button.",
+      "files": [
+        "frontend/src/components/ProductCard.tsx",
+        "frontend/src/components/ProductDetailModal.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-about-us-page-featuring-levea-organics-brand-story-village-imagery-mission-statement-and-optional-team-section-page-must-reflect-premium-organic-brand-aesthetic",
+      "featureTitle": "Create About Us page featuring Levea Organics brand story, village imagery, mission statement, and optional team section. Page must reflect premium organic brand aesthetic.",
+      "files": [
+        "frontend/src/pages/About.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-contact-page-with-form-including-name-email-and-message-fields-implement-client-side-validation-display-success-message-on-successful-submission-and-show-error-messages-for-validation-failures-include-clickable-phone-and-email-contact-information",
+      "featureTitle": "Build Contact page with form including name, email, and message fields. Implement client-side validation, display success message on successful submission, and show error messages for validation failures. Include clickable phone and email contact information.",
+      "files": [
+        "frontend/src/pages/Contact.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-21"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-cart-sidebar-that-slides-in-from-right-side-displaying-product-thumbnails-names-quantity-controls-increment-decrement-remove-buttons-and-price-breakdown-subtotal-tax-delivery-fee-total-include-promo-code-input-field-ui-only-and-checkout-button-cart-state-must-persist-in-localstorage",
+      "featureTitle": "Implement cart sidebar that slides in from right side displaying product thumbnails, names, quantity controls (increment/decrement), remove buttons, and price breakdown (subtotal, tax, delivery fee, total). Include promo code input field (UI only) and 'Checkout' button. Cart state must persist in localStorage.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CartSidebar.tsx",
+        "frontend/src/context/CartContext.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-22"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-checkout-page-ui-with-billing-details-form-name-address-phone-email-order-summary-section-and-payment-method-selection-cod-upi-card-ui-only-display-order-confirmation-popup-on-place-order-button-click",
+      "featureTitle": "Create Checkout page UI with billing details form (name, address, phone, email), order summary section, and payment method selection (COD, UPI, Card - UI only). Display order confirmation popup on 'Place Order' button click.",
+      "files": [
+        "frontend/src/components/OrderConfirmation.tsx",
+        "frontend/src/pages/Checkout.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-23"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-custom-404-error-page-with-cartoon-cow-illustration-friendly-playful-error-message-search-bar-sitemap-link-popular-products-section-and-optional-mini-game-find-the-ingredient-with-discount-message",
+      "featureTitle": "Design custom 404 error page with cartoon cow illustration, friendly playful error message, search bar, sitemap link, popular products section, and optional mini-game ('Find the Ingredient' with discount message).",
+      "files": [
+        "frontend/src/pages/NotFound.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-24"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-dark-mode-toggle-button-that-switches-between-light-and-dark-color-schemes-dark-mode-preference-must-persist-in-localstorage-update-all-pages-and-components-to-support-both-themes-with-appropriate-color-adjustments",
+      "featureTitle": "Implement dark mode toggle button that switches between light and dark color schemes. Dark mode preference must persist in localStorage. Update all pages and components to support both themes with appropriate color adjustments.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/DarkModeToggle.tsx",
+        "frontend/src/context/ThemeContext.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-25"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-scroll-animations-using-intersection-observer-api-for-home-page-sections-trust-badges-featured-products-testimonials-etc-elements-should-fade-in-and-slide-up-as-they-enter-viewport",
+      "featureTitle": "Implement scroll animations using Intersection Observer API for Home page sections (trust badges, featured products, testimonials, etc.). Elements should fade in and slide up as they enter viewport.",
+      "files": [
+        "frontend/src/hooks/useIntersectionObserver.ts",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-26"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-back-to-top-button-that-appears-after-scrolling-down-300px-button-must-smoothly-scroll-page-to-top-on-click-and-include-fade-in-fade-out-animation",
+      "featureTitle": "Create back-to-top button that appears after scrolling down 300px. Button must smoothly scroll page to top on click and include fade-in/fade-out animation.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/BackToTop.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-27"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-loading-skeleton-shimmer-effect-for-product-grids-and-content-sections-during-data-fetch-skeleton-must-match-the-layout-of-actual-content",
+      "featureTitle": "Implement loading skeleton shimmer effect for product grids and content sections during data fetch. Skeleton must match the layout of actual content.",
+      "files": [
+        "frontend/src/components/FeaturedProducts.tsx",
+        "frontend/src/components/ProductCardSkeleton.tsx",
+        "frontend/src/pages/Shop.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-28"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-comprehensive-design-system-across-all-pages-forest-green-2f5d50-brown-8b5e3c-cream-f8f6f0-soft-gold-accents-for-colors-playfair-display-for-headings-and-poppins-for-body-text-8px-spacing-scale-soft-shadows-rounded-corners-glassmorphism-effects-where-appropriate-smooth-hover-animations-button-hover-scale-effects-card-hover-elevation-with-shadows-and-elegant-fade-transitions",
+      "featureTitle": "Apply comprehensive design system across all pages: Forest Green (#2F5D50), Brown (#8B5E3C), Cream (#F8F6F0), Soft Gold accents for colors; Playfair Display for headings and Poppins for body text; 8px spacing scale; soft shadows; rounded corners; glassmorphism effects where appropriate; smooth hover animations; button hover scale effects; card hover elevation with shadows; and elegant fade transitions.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-29"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-ensure-full-mobile-responsiveness-for-all-pages-using-mobile-first-design-approach-and-css-media-queries-test-layouts-on-mobile-320px-767px-tablet-768px-1023px-and-desktop-1024px-breakpoints",
+      "featureTitle": "Ensure full mobile responsiveness for all pages using mobile-first design approach and CSS media queries. Test layouts on mobile (320px-767px), tablet (768px-1023px), and desktop (1024px+) breakpoints.",
+      "files": [
+        "frontend/src/components/Navbar.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-30"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-accessibility-features-semantic-html5-elements-meta-tags-title-description-viewport-proper-alt-text-for-all-images-aria-roles-for-interactive-components-keyboard-navigation-support-and-high-color-contrast-compliance-wcag-aa-minimum",
+      "featureTitle": "Implement accessibility features: semantic HTML5 elements, meta tags (title, description, viewport), proper alt text for all images, ARIA roles for interactive components, keyboard navigation support, and high color contrast compliance (WCAG AA minimum).",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-31"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-all-generated-product-images-hero-images-trust-badge-icons-testimonial-photos-instagram-gallery-images-cow-illustration-and-brand-logo-as-static-assets-from-frontend-public-assets-generated-directory-images-must-be-loaded-directly-in-frontend-components-without-backend-routing",
+      "featureTitle": "Render all generated product images, hero images, trust badge icons, testimonial photos, Instagram gallery images, cow illustration, and brand logo as static assets from frontend/public/assets/generated directory. Images must be loaded directly in frontend components without backend routing.",
+      "files": [
+        "frontend/src/utils/imageAssets.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-33"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

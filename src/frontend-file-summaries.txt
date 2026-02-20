@@ -1,0 +1,9 @@
+{
+  "frontend/src/components/BilonaProcess.tsx": "Interactive timeline component displaying the four stages of traditional Bilona ghee-making process with hover effects and responsive layout.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero section with gradient background, value proposition text, CTA buttons, and hero product image with subtle parallax effect.",
+  "frontend/src/components/InstagramGallery.tsx": "Instagram gallery grid component with lightbox functionality for viewing images, keyboard navigation support, and smooth animations.",
+  "frontend/src/hooks/useIntersectionObserver.ts": "Custom React hook using Intersection Observer API to detect when elements enter viewport for scroll-triggered animations.",
+  "frontend/src/hooks/useScrollPosition.ts": "Custom React hook that tracks window scroll position and returns boolean indicating if scrolled past a threshold value.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration with custom Levea Organics brand colors (Forest Green, Brown, Cream, Soft Gold), custom fonts (Playfair Display, Poppins), and extended theme settings.",
+  "frontend/src/index.css": "Global stylesheet with Levea Organics brand design system including custom OKLCH color variables for light/dark modes, Google Fonts imports (Playfair Display and Poppins), and Tailwind CSS integration with custom utility classes for brand colors."
+}

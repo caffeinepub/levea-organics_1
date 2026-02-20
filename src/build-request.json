@@ -1,0 +1,590 @@
+{
+  "kind": "build_request",
+  "title": "Build Levea Organics Premium E-Commerce Website",
+  "projectName": "Levea Organics",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Implement backend product catalog system storing five organic products: Pure A2 Cow Ghee, Neyyodialu, Pindodalu, Organic Honey, and Turmeric Powder. Each product must include name, category, price, description, image filename, and featured status fields.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Product data structure includes all required fields",
+        "Query methods return products by category, featured status, and ID",
+        "Product data is stable across canister upgrades"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create backend cart management system supporting add item, update quantity, remove item, and clear cart operations. Cart must persist user sessions and calculate subtotal, tax, delivery fee, and total.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Cart operations work for authenticated users",
+        "Cart calculates price breakdown correctly",
+        "Cart state persists across page refreshes"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement backend contact form submission handler that stores name, email, and message with timestamp. Include query methods to retrieve submissions.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact submissions are stored with all fields and timestamp",
+        "Query methods return submissions with proper ordering",
+        "Form validation errors are returned to frontend"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build backend newsletter subscription system that stores email addresses with subscription timestamp and prevents duplicate subscriptions.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Email addresses are stored uniquely",
+        "Duplicate subscription attempts return appropriate error",
+        "Subscription timestamps are recorded"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create sticky transparent navbar that transitions to solid Forest Green (#2F5D50) background on scroll. Include Levea Organics logo, navigation links (Home, Shop, About, Contact) with active page highlighting, cart icon with live item count badge, and mobile hamburger menu with slide-in drawer.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navbar is transparent at page top and solid on scroll",
+        "Active page is visually highlighted in navigation",
+        "Cart icon displays current item count",
+        "Mobile menu opens with smooth animation and closes on link click",
+        "Navbar is fully responsive on mobile, tablet, and desktop"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Design Home page hero section with full-width gradient background (Forest Green #2F5D50 to Cream #F8F6F0), high-quality hero product image, value proposition headline, subheadline, primary 'Shop Now' CTA button, secondary 'Learn More' CTA button, and subtle parallax scroll effect.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section spans full viewport width",
+        "Gradient background renders correctly",
+        "Both CTA buttons are functional and styled with hover animations",
+        "Parallax effect works smoothly on scroll",
+        "Hero is responsive on all screen sizes"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Build Home page trust badges section displaying four badges: '100% Natural', 'No Chemicals', 'Farm Fresh', and 'Lab Tested'. Each badge must include an icon and descriptive text in a grid layout.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All four trust badges are displayed",
+        "Icons and text are clearly visible",
+        "Grid layout is responsive"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Create Home page Featured/Best Sellers section with responsive grid of 4-6 product cards. Each card must display product image, name, price, and 'Add to Cart' button with hover elevation effect and soft shadow. Include 'View All' button linking to Shop page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Product cards display all required information",
+        "Cards have hover animation with elevation and shadow",
+        "Add to Cart buttons are functional",
+        "View All button navigates to Shop page",
+        "Grid is responsive across devices"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Design Home page Traditional Bilona Process section with interactive timeline UI showing four stages: Milk → Curd → Butter → Ghee. Implement hover effects on each stage to reveal additional details.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Timeline displays all four process stages",
+        "Hover effects reveal stage details smoothly",
+        "Timeline is responsive on mobile devices"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Build Home page Why Choose Us section with comparison layout highlighting traditional methods, organic ingredients, and sustainability practices.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Comparison layout is clear and visually appealing",
+        "All three key points are highlighted",
+        "Section is responsive"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Create Home page customer testimonials carousel slider displaying star ratings, customer names, photos, and quotes. Implement smooth auto-advance and manual navigation controls.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Carousel displays testimonials with all fields",
+        "Auto-advance works with configurable timing",
+        "Manual navigation buttons are functional",
+        "Carousel is touch-enabled on mobile"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Design Home page Instagram gallery section with grid layout of sample product images. Implement click-to-enlarge lightbox functionality.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Instagram grid displays sample images",
+        "Lightbox opens on image click with smooth animation",
+        "Lightbox includes close button and navigation",
+        "Grid is responsive"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Build Home page newsletter subscription section with email input field, subscribe button, and privacy policy link. Implement form validation and display success/error messages after submission.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Email validation prevents invalid submissions",
+        "Subscribe button triggers backend subscription",
+        "Success message appears on successful subscription",
+        "Error message displays for duplicate or failed subscriptions"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Create Home page FAQ accordion section with expandable/collapsible answers. Implement smooth expand/collapse animations and ensure only one FAQ is open at a time.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "FAQ items expand and collapse smoothly",
+        "Only one FAQ item is open at a time",
+        "Accordion is keyboard accessible"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Design premium footer section including Levea Organics logo, copyright notice, navigation links, contact information (phone, email), and social media icons with hover animations. Footer must be consistent across all pages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer displays all required elements",
+        "Social media icons have smooth hover animations",
+        "Footer is responsive on all devices",
+        "Footer appears consistently on all pages"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Build Shop page with responsive product grid displaying all available products. Implement category filtering with checkboxes or buttons, price range slider, and sorting options (Price: Low to High, Price: High to Low, Newest).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Product grid displays all products from backend",
+        "Category filters update grid in real-time",
+        "Price range slider filters products correctly",
+        "Sorting options reorder products as expected",
+        "Grid is responsive"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Create Shop page live search functionality with instant filtering as user types. Search should match product names and descriptions.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Search input filters products in real-time",
+        "Search matches both product names and descriptions",
+        "No results message displays when no matches found"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Implement Shop page wishlist toggle UI (heart icon) on each product card. Wishlist state must persist in localStorage.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Heart icon toggles between filled and outlined states",
+        "Wishlist state persists across page refreshes",
+        "Visual feedback on wishlist toggle"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Build product detail modal with high-resolution zoomable product image, product name, price, detailed description, quantity selector with increment/decrement buttons, and 'Add to Cart' button. Modal must open with smooth fade animation and include close button.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Modal opens with fade animation when product is clicked",
+        "Image zoom functionality works on hover or click",
+        "Quantity selector updates correctly",
+        "Add to Cart button adds product with selected quantity",
+        "Modal closes on close button click or outside click"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Create About Us page featuring Levea Organics brand story, village imagery, mission statement, and optional team section. Page must reflect premium organic brand aesthetic.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Brand story is prominently displayed",
+        "Village imagery is integrated throughout",
+        "Mission statement is clearly visible",
+        "Page follows design system colors and typography"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Build Contact page with form including name, email, and message fields. Implement client-side validation, display success message on successful submission, and show error messages for validation failures. Include clickable phone and email contact information.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form validates all required fields before submission",
+        "Success message appears after backend confirms submission",
+        "Error messages display for invalid inputs",
+        "Phone and email are clickable links",
+        "Form clears after successful submission"
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "text": "Implement cart sidebar that slides in from right side displaying product thumbnails, names, quantity controls (increment/decrement), remove buttons, and price breakdown (subtotal, tax, delivery fee, total). Include promo code input field (UI only) and 'Checkout' button. Cart state must persist in localStorage.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Cart sidebar slides in smoothly when opened",
+        "All cart items display with correct information",
+        "Quantity controls update cart and price breakdown",
+        "Remove button deletes items from cart",
+        "Price breakdown calculates correctly",
+        "Cart state persists across page refreshes via localStorage",
+        "Checkout button navigates to checkout page"
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "text": "Create Checkout page UI with billing details form (name, address, phone, email), order summary section, and payment method selection (COD, UPI, Card - UI only). Display order confirmation popup on 'Place Order' button click.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Billing form validates all required fields",
+        "Order summary displays cart items and total",
+        "Payment method selection is functional",
+        "Order confirmation popup appears with success message",
+        "Checkout page is fully responsive"
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "text": "Design custom 404 error page with cartoon cow illustration, friendly playful error message, search bar, sitemap link, popular products section, and optional mini-game ('Find the Ingredient' with discount message).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "404 page displays cow illustration and friendly message",
+        "Search bar is functional",
+        "Sitemap link navigates to home or site map",
+        "Popular products section displays featured items",
+        "Mini-game is interactive and displays discount message on completion"
+      ]
+    },
+    {
+      "id": "REQ-25",
+      "text": "Implement dark mode toggle button that switches between light and dark color schemes. Dark mode preference must persist in localStorage. Update all pages and components to support both themes with appropriate color adjustments.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Toggle button switches themes instantly",
+        "Dark mode preference persists across sessions",
+        "All pages and components render correctly in both themes",
+        "Color contrast remains accessible in dark mode"
+      ]
+    },
+    {
+      "id": "REQ-26",
+      "text": "Implement scroll animations using Intersection Observer API for Home page sections (trust badges, featured products, testimonials, etc.). Elements should fade in and slide up as they enter viewport.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Sections animate smoothly when scrolled into view",
+        "Animations trigger only once per element",
+        "Animations are performant without jank"
+      ]
+    },
+    {
+      "id": "REQ-27",
+      "text": "Create back-to-top button that appears after scrolling down 300px. Button must smoothly scroll page to top on click and include fade-in/fade-out animation.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Button appears after scrolling threshold",
+        "Button fades in and out smoothly",
+        "Click scrolls page to top with smooth animation",
+        "Button is fixed and positioned consistently"
+      ]
+    },
+    {
+      "id": "REQ-28",
+      "text": "Implement loading skeleton shimmer effect for product grids and content sections during data fetch. Skeleton must match the layout of actual content.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Skeleton displays during async data loading",
+        "Shimmer animation is smooth and visually appealing",
+        "Skeleton layout matches loaded content structure"
+      ]
+    },
+    {
+      "id": "REQ-29",
+      "text": "Apply comprehensive design system across all pages: Forest Green (#2F5D50), Brown (#8B5E3C), Cream (#F8F6F0), Soft Gold accents for colors; Playfair Display for headings and Poppins for body text; 8px spacing scale; soft shadows; rounded corners; glassmorphism effects where appropriate; smooth hover animations; button hover scale effects; card hover elevation with shadows; and elegant fade transitions.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color palette is consistent across all pages",
+        "Typography uses specified Google Fonts",
+        "Spacing follows 8px scale (8, 16, 24, 32, etc.)",
+        "All interactive elements have hover animations",
+        "Design feels cohesive and premium"
+      ]
+    },
+    {
+      "id": "REQ-30",
+      "text": "Ensure full mobile responsiveness for all pages using mobile-first design approach and CSS media queries. Test layouts on mobile (320px-767px), tablet (768px-1023px), and desktop (1024px+) breakpoints.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All pages render correctly on mobile devices",
+        "Navigation switches to hamburger menu on mobile",
+        "Product grids adjust column count based on screen size",
+        "Forms and inputs are touch-friendly",
+        "No horizontal scrolling on any device"
+      ]
+    },
+    {
+      "id": "REQ-31",
+      "text": "Implement accessibility features: semantic HTML5 elements, meta tags (title, description, viewport), proper alt text for all images, ARIA roles for interactive components, keyboard navigation support, and high color contrast compliance (WCAG AA minimum).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All images have descriptive alt text",
+        "Interactive elements are keyboard accessible",
+        "ARIA labels are present where needed",
+        "Color contrast meets WCAG AA standards",
+        "Page structure uses semantic HTML"
+      ]
+    },
+    {
+      "id": "REQ-32",
+      "text": "Optimize performance: use WebP image format with fallbacks, implement lazy loading for images below the fold, use responsive images with srcset attributes, compress and optimize all assets, and organize code into modular JavaScript files.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Images are served in WebP format where supported",
+        "Below-fold images load lazily",
+        "Responsive images use srcset for different screen sizes",
+        "JavaScript is modular and organized"
+      ]
+    },
+    {
+      "id": "REQ-33",
+      "text": "Render all generated product images, hero images, trust badge icons, testimonial photos, Instagram gallery images, cow illustration, and brand logo as static assets from frontend/public/assets/generated directory. Images must be loaded directly in frontend components without backend routing.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All generated images are referenced from frontend/public/assets/generated",
+        "Images load correctly across all pages",
+        "No 404 errors for image assets"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use only React with TypeScript for frontend, not vanilla HTML/CSS/JavaScript",
+    "Backend must use single-actor Motoko architecture only",
+    "Do not modify immutable frontend paths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui",
+    "No external authentication services except Internet Identity",
+    "No real payment processing integrations (Stripe UI only if needed)",
+    "No real-time features like WebSockets",
+    "No third-party JavaScript libraries for animations or carousels"
+  ],
+  "nonGoals": [
+    "Backend order processing or payment gateway integration",
+    "Real Instagram API integration",
+    "Email sending functionality",
+    "Multi-language support",
+    "Admin dashboard for product management",
+    "User accounts beyond Internet Identity authentication",
+    "Inventory management system",
+    "Shipping calculation based on location"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Levea Organics vector logo with organic leaf design in Forest Green and Brown colors (logo.dim_400x100.png)",
+      "Hero section high-quality image of A2 Cow Ghee jar in rustic village setting with natural lighting (hero-ghee.dim_1920x800.png)",
+      "Trust badge icon: Natural leaf symbol in Forest Green (icon-natural.dim_64x64.png)",
+      "Trust badge icon: Crossed-out chemical bottle in brown (icon-no-chemicals.dim_64x64.png)",
+      "Trust badge icon: Farm barn illustration in earth tones (icon-farm-fresh.dim_64x64.png)",
+      "Trust badge icon: Laboratory beaker with checkmark in Forest Green (icon-lab-tested.dim_64x64.png)",
+      "Product photo: Pure A2 Cow Ghee in glass jar with village background (product-ghee.dim_600x600.png)",
+      "Product photo: Neyyodialu traditional sweet in clay bowl (product-neyyodialu.dim_600x600.png)",
+      "Product photo: Pindodalu dessert in copper dish (product-pindodalu.dim_600x600.png)",
+      "Product photo: Organic honey in hexagonal glass jar with honeycomb (product-honey.dim_600x600.png)",
+      "Product photo: Turmeric powder in wooden bowl with fresh turmeric roots (product-turmeric.dim_600x600.png)",
+      "Bilona process illustration: Traditional clay pot with fresh milk (process-milk.dim_300x300.png)",
+      "Bilona process illustration: Curd setting in earthen pot (process-curd.dim_300x300.png)",
+      "Bilona process illustration: Traditional wooden churner making butter (process-butter.dim_300x300.png)",
+      "Bilona process illustration: Golden ghee in brass vessel (process-ghee.dim_300x300.png)",
+      "Customer testimonial portrait: Smiling Indian woman in traditional attire (testimonial-1.dim_100x100.png)",
+      "Customer testimonial portrait: Happy middle-aged man with rural background (testimonial-2.dim_100x100.png)",
+      "Customer testimonial portrait: Young family with children (testimonial-3.dim_100x100.png)",
+      "Instagram gallery sample: Village cow grazing in green field (instagram-1.dim_400x400.png)",
+      "Instagram gallery sample: Traditional ghee making process (instagram-2.dim_400x400.png)",
+      "Instagram gallery sample: Organic honey harvesting (instagram-3.dim_400x400.png)",
+      "Instagram gallery sample: Fresh turmeric roots (instagram-4.dim_400x400.png)",
+      "Instagram gallery sample: Village farm landscape at sunrise (instagram-5.dim_400x400.png)",
+      "Instagram gallery sample: Traditional desserts platter (instagram-6.dim_400x400.png)",
+      "404 page cartoon illustration: Friendly smiling cow with confused expression in village setting (cow-404.dim_600x600.png)",
+      "About page village landscape: Traditional Indian village with cows and farms (village-scene.dim_1200x600.png)",
+      "Social media icon: Instagram logo in Forest Green (social-instagram.dim_32x32.png)",
+      "Social media icon: Facebook logo in Forest Green (social-facebook.dim_32x32.png)",
+      "Social media icon: Twitter logo in Forest Green (social-twitter.dim_32x32.png)"
+    ],
+    "edits": []
+  }
+}

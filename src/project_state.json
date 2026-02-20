@@ -1,0 +1,436 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Premium multi-page e-commerce website for Levea Organics, an organic village products brand selling A2 Cow Ghee, Neyyodialu, Pindodalu, Organic Honey, and Turmeric Powder. Investor-ready, fully responsive, production-ready with custom design system (Forest Green #2F5D50, Brown #8B5E3C, Cream #F8F6F0). Built with vanilla HTML5/CSS3/JavaScript.",
+  "architectural_notes": [
+    "Design system: Forest Green #2F5D50, Brown #8B5E3C, Cream #F8F6F0, Soft Gold accents",
+    "Typography: Playfair Display for headings, Poppins for body text",
+    "Tech stack: Vanilla HTML5/CSS3/JavaScript (ES6+), no frameworks or libraries",
+    "Folder structure: index.html, css/, js/, img/, fonts/, README.md",
+    "Mobile-first responsive design with 8px spacing scale",
+    "Micro-interactions: button hover scale, card elevation, smooth fade transitions",
+    "Cart and dark mode state persisted in localStorage",
+    "Modular JavaScript files with clean separation of concerns",
+    "Performance: WebP images, lazy loading, responsive srcset, no inline styles",
+    "Accessibility: semantic HTML5, ARIA roles, keyboard navigation, high contrast compliance"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Levea Organics vector logo with organic leaf design in Forest Green and Brown colors (logo.dim_400x100.png)\n- Hero section high-quality image of A2 Cow Ghee jar in rustic village setting with natural lighting (hero-ghee.dim_1920x800.png)\n- Trust badge icon: Natural leaf symbol in Forest Green (icon-natural.dim_64x64.png)\n- Trust badge icon: Crossed-out chemical bottle in brown (icon-no-chemicals.dim_64x64.png)\n- Trust badge icon: Farm barn illustration in earth tones (icon-farm-fresh.dim_64x64.png)\n- Trust badge icon: Laboratory beaker with checkmark in Forest Green (icon-lab-tested.dim_64x64.png)\n- Product photo: Pure A2 Cow Ghee in glass jar with village background (product-ghee.dim_600x600.png)\n- Product photo: Neyyodialu traditional sweet in clay bowl (product-neyyodialu.dim_600x600.png)\n- Product photo: Pindodalu dessert in copper dish (product-pindodalu.dim_600x600.png)\n- Product photo: Organic honey in hexagonal glass jar with honeycomb (product-honey.dim_600x600.png)\n- Product photo: Turmeric powder in wooden bowl with fresh turmeric roots (product-turmeric.dim_600x600.png)\n- Bilona process illustration: Traditional clay pot with fresh milk (process-milk.dim_300x300.png)\n- Bilona process illustration: Curd setting in earthen pot (process-curd.dim_300x300.png)\n- Bilona process illustration: Traditional wooden churner making butter (process-butter.dim_300x300.png)\n- Bilona process illustration: Golden ghee in brass vessel (process-ghee.dim_300x300.png)\n- Customer testimonial portrait: Smiling Indian woman in traditional attire (testimonial-1.dim_100x100.png)\n- Customer testimonial portrait: Happy middle-aged man with rural background (testimonial-2.dim_100x100.png)\n- Customer testimonial portrait: Young family with children (testimonial-3.dim_100x100.png)\n- Instagram gallery sample: Village cow grazing in green field (instagram-1.dim_400x400.png)\n- Instagram gallery sample: Traditional ghee making process (instagram-2.dim_400x400.png)\n- Instagram gallery sample: Organic honey harvesting (instagram-3.dim_400x400.png)\n- Instagram gallery sample: Fresh turmeric roots (instagram-4.dim_400x400.png)\n- Instagram gallery sample: Village farm landscape at sunrise (instagram-5.dim_400x400.png)\n- Instagram gallery sample: Traditional desserts platter (instagram-6.dim_400x400.png)\n- 404 page cartoon illustration: Friendly smiling cow with confused expression in village setting (cow-404.dim_600x600.png)\n- About page village landscape: Traditional Indian village with cows and farms (village-scene.dim_1200x600.png)\n- Social media icon: Instagram logo in Forest Green (social-instagram.dim_32x32.png)\n- Social media icon: Facebook logo in Forest Green (social-facebook.dim_32x32.png)\n- Social media icon: Twitter logo in Forest Green (social-twitter.dim_32x32.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-sticky-transparent-navbar-that-transitions-to-solid-forest-green-2f5d50-background-on-scroll-include-levea-organics-logo-navigation-links-home-shop-about-contact-with-active-page-highlighting-cart-icon-with-live-item-count-badge-and-mobile-hamburger-menu-with-slide-in-drawer",
+      "title": "Create sticky transparent navbar that transitions to solid Forest Green (#2F5D50) background on scroll. Include Levea Organics logo, navigation links (Home, Shop, About, Contact) with active page highlighting, cart icon with live item count badge, and mobile hamburger menu with slide-in drawer.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-home-page-hero-section-with-full-width-gradient-background-forest-green-2f5d50-to-cream-f8f6f0-high-quality-hero-product-image-value-proposition-headline-subheadline-primary-shop-now-cta-button-secondary-learn-more-cta-button-and-subtle-parallax-scroll-effect",
+      "title": "Design Home page hero section with full-width gradient background (Forest Green #2F5D50 to Cream #F8F6F0), high-quality hero product image, value proposition headline, subheadline, primary 'Shop Now' CTA button, secondary 'Learn More' CTA button, and subtle parallax scroll effect.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-home-page-trust-badges-section-displaying-four-badges-100-natural-no-chemicals-farm-fresh-and-lab-tested-each-badge-must-include-an-icon-and-descriptive-text-in-a-grid-layout",
+      "title": "Build Home page trust badges section displaying four badges: '100% Natural', 'No Chemicals', 'Farm Fresh', and 'Lab Tested'. Each badge must include an icon and descriptive text in a grid layout.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-home-page-featured-best-sellers-section-with-responsive-grid-of-4-6-product-cards-each-card-must-display-product-image-name-price-and-add-to-cart-button-with-hover-elevation-effect-and-soft-shadow-include-view-all-button-linking-to-shop-page",
+      "title": "Create Home page Featured/Best Sellers section with responsive grid of 4-6 product cards. Each card must display product image, name, price, and 'Add to Cart' button with hover elevation effect and soft shadow. Include 'View All' button linking to Shop page.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-home-page-traditional-bilona-process-section-with-interactive-timeline-ui-showing-four-stages-milk-curd-butter-ghee-implement-hover-effects-on-each-stage-to-reveal-additional-details",
+      "title": "Design Home page Traditional Bilona Process section with interactive timeline UI showing four stages: Milk → Curd → Butter → Ghee. Implement hover effects on each stage to reveal additional details.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-home-page-why-choose-us-section-with-comparison-layout-highlighting-traditional-methods-organic-ingredients-and-sustainability-practices",
+      "title": "Build Home page Why Choose Us section with comparison layout highlighting traditional methods, organic ingredients, and sustainability practices.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-home-page-customer-testimonials-carousel-slider-displaying-star-ratings-customer-names-photos-and-quotes-implement-smooth-auto-advance-and-manual-navigation-controls",
+      "title": "Create Home page customer testimonials carousel slider displaying star ratings, customer names, photos, and quotes. Implement smooth auto-advance and manual navigation controls.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-home-page-instagram-gallery-section-with-grid-layout-of-sample-product-images-implement-click-to-enlarge-lightbox-functionality",
+      "title": "Design Home page Instagram gallery section with grid layout of sample product images. Implement click-to-enlarge lightbox functionality.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-home-page-newsletter-subscription-section-with-email-input-field-subscribe-button-and-privacy-policy-link-implement-form-validation-and-display-success-error-messages-after-submission",
+      "title": "Build Home page newsletter subscription section with email input field, subscribe button, and privacy policy link. Implement form validation and display success/error messages after submission.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-home-page-faq-accordion-section-with-expandable-collapsible-answers-implement-smooth-expand-collapse-animations-and-ensure-only-one-faq-is-open-at-a-time",
+      "title": "Create Home page FAQ accordion section with expandable/collapsible answers. Implement smooth expand/collapse animations and ensure only one FAQ is open at a time.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-premium-footer-section-including-levea-organics-logo-copyright-notice-navigation-links-contact-information-phone-email-and-social-media-icons-with-hover-animations-footer-must-be-consistent-across-all-pages",
+      "title": "Design premium footer section including Levea Organics logo, copyright notice, navigation links, contact information (phone, email), and social media icons with hover animations. Footer must be consistent across all pages.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-shop-page-with-responsive-product-grid-displaying-all-available-products-implement-category-filtering-with-checkboxes-or-buttons-price-range-slider-and-sorting-options-price-low-to-high-price-high-to-low-newest",
+      "title": "Build Shop page with responsive product grid displaying all available products. Implement category filtering with checkboxes or buttons, price range slider, and sorting options (Price: Low to High, Price: High to Low, Newest).",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-shop-page-live-search-functionality-with-instant-filtering-as-user-types-search-should-match-product-names-and-descriptions",
+      "title": "Create Shop page live search functionality with instant filtering as user types. Search should match product names and descriptions.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-shop-page-wishlist-toggle-ui-heart-icon-on-each-product-card-wishlist-state-must-persist-in-localstorage",
+      "title": "Implement Shop page wishlist toggle UI (heart icon) on each product card. Wishlist state must persist in localStorage.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-product-detail-modal-with-high-resolution-zoomable-product-image-product-name-price-detailed-description-quantity-selector-with-increment-decrement-buttons-and-add-to-cart-button-modal-must-open-with-smooth-fade-animation-and-include-close-button",
+      "title": "Build product detail modal with high-resolution zoomable product image, product name, price, detailed description, quantity selector with increment/decrement buttons, and 'Add to Cart' button. Modal must open with smooth fade animation and include close button.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-about-us-page-featuring-levea-organics-brand-story-village-imagery-mission-statement-and-optional-team-section-page-must-reflect-premium-organic-brand-aesthetic",
+      "title": "Create About Us page featuring Levea Organics brand story, village imagery, mission statement, and optional team section. Page must reflect premium organic brand aesthetic.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-contact-page-with-form-including-name-email-and-message-fields-implement-client-side-validation-display-success-message-on-successful-submission-and-show-error-messages-for-validation-failures-include-clickable-phone-and-email-contact-information",
+      "title": "Build Contact page with form including name, email, and message fields. Implement client-side validation, display success message on successful submission, and show error messages for validation failures. Include clickable phone and email contact information.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-cart-sidebar-that-slides-in-from-right-side-displaying-product-thumbnails-names-quantity-controls-increment-decrement-remove-buttons-and-price-breakdown-subtotal-tax-delivery-fee-total-include-promo-code-input-field-ui-only-and-checkout-button-cart-state-must-persist-in-localstorage",
+      "title": "Implement cart sidebar that slides in from right side displaying product thumbnails, names, quantity controls (increment/decrement), remove buttons, and price breakdown (subtotal, tax, delivery fee, total). Include promo code input field (UI only) and 'Checkout' button. Cart state must persist in localStorage.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-checkout-page-ui-with-billing-details-form-name-address-phone-email-order-summary-section-and-payment-method-selection-cod-upi-card-ui-only-display-order-confirmation-popup-on-place-order-button-click",
+      "title": "Create Checkout page UI with billing details form (name, address, phone, email), order summary section, and payment method selection (COD, UPI, Card - UI only). Display order confirmation popup on 'Place Order' button click.",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-custom-404-error-page-with-cartoon-cow-illustration-friendly-playful-error-message-search-bar-sitemap-link-popular-products-section-and-optional-mini-game-find-the-ingredient-with-discount-message",
+      "title": "Design custom 404 error page with cartoon cow illustration, friendly playful error message, search bar, sitemap link, popular products section, and optional mini-game ('Find the Ingredient' with discount message).",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-dark-mode-toggle-button-that-switches-between-light-and-dark-color-schemes-dark-mode-preference-must-persist-in-localstorage-update-all-pages-and-components-to-support-both-themes-with-appropriate-color-adjustments",
+      "title": "Implement dark mode toggle button that switches between light and dark color schemes. Dark mode preference must persist in localStorage. Update all pages and components to support both themes with appropriate color adjustments.",
+      "reqIds": [
+        "REQ-25"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-scroll-animations-using-intersection-observer-api-for-home-page-sections-trust-badges-featured-products-testimonials-etc-elements-should-fade-in-and-slide-up-as-they-enter-viewport",
+      "title": "Implement scroll animations using Intersection Observer API for Home page sections (trust badges, featured products, testimonials, etc.). Elements should fade in and slide up as they enter viewport.",
+      "reqIds": [
+        "REQ-26"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-back-to-top-button-that-appears-after-scrolling-down-300px-button-must-smoothly-scroll-page-to-top-on-click-and-include-fade-in-fade-out-animation",
+      "title": "Create back-to-top button that appears after scrolling down 300px. Button must smoothly scroll page to top on click and include fade-in/fade-out animation.",
+      "reqIds": [
+        "REQ-27"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-loading-skeleton-shimmer-effect-for-product-grids-and-content-sections-during-data-fetch-skeleton-must-match-the-layout-of-actual-content",
+      "title": "Implement loading skeleton shimmer effect for product grids and content sections during data fetch. Skeleton must match the layout of actual content.",
+      "reqIds": [
+        "REQ-28"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-comprehensive-design-system-across-all-pages-forest-green-2f5d50-brown-8b5e3c-cream-f8f6f0-soft-gold-accents-for-colors-playfair-display-for-headings-and-poppins-for-body-text-8px-spacing-scale-soft-shadows-rounded-corners-glassmorphism-effects-where-appropriate-smooth-hover-animations-button-hover-scale-effects-card-hover-elevation-with-shadows-and-elegant-fade-transitions",
+      "title": "Apply comprehensive design system across all pages: Forest Green (#2F5D50), Brown (#8B5E3C), Cream (#F8F6F0), Soft Gold accents for colors; Playfair Display for headings and Poppins for body text; 8px spacing scale; soft shadows; rounded corners; glassmorphism effects where appropriate; smooth hover animations; button hover scale effects; card hover elevation with shadows; and elegant fade transitions.",
+      "reqIds": [
+        "REQ-29"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-full-mobile-responsiveness-for-all-pages-using-mobile-first-design-approach-and-css-media-queries-test-layouts-on-mobile-320px-767px-tablet-768px-1023px-and-desktop-1024px-breakpoints",
+      "title": "Ensure full mobile responsiveness for all pages using mobile-first design approach and CSS media queries. Test layouts on mobile (320px-767px), tablet (768px-1023px), and desktop (1024px+) breakpoints.",
+      "reqIds": [
+        "REQ-30"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-accessibility-features-semantic-html5-elements-meta-tags-title-description-viewport-proper-alt-text-for-all-images-aria-roles-for-interactive-components-keyboard-navigation-support-and-high-color-contrast-compliance-wcag-aa-minimum",
+      "title": "Implement accessibility features: semantic HTML5 elements, meta tags (title, description, viewport), proper alt text for all images, ARIA roles for interactive components, keyboard navigation support, and high color contrast compliance (WCAG AA minimum).",
+      "reqIds": [
+        "REQ-31"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-all-generated-product-images-hero-images-trust-badge-icons-testimonial-photos-instagram-gallery-images-cow-illustration-and-brand-logo-as-static-assets-from-frontend-public-assets-generated-directory-images-must-be-loaded-directly-in-frontend-components-without-backend-routing",
+      "title": "Render all generated product images, hero images, trust badge icons, testimonial photos, Instagram gallery images, cow illustration, and brand logo as static assets from frontend/public/assets/generated directory. Images must be loaded directly in frontend components without backend routing.",
+      "reqIds": [
+        "REQ-33"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Sticky transparent navbar with logo, navigation, cart icon, mobile menu, scroll-to-solid background",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Hero section with gradient background, product image, headlines, CTAs, optional parallax",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Trust badges section (100% Natural, No Chemicals, Farm Fresh, Lab Tested)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Featured/Best Sellers product grid with 4-6 cards and View All button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Traditional Bilona Process timeline UI with interactive hover effects",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Why Choose Us comparison section highlighting traditional methods",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Customer testimonials carousel with star ratings, photos, quotes",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Instagram gallery grid with click-to-enlarge functionality",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Newsletter subscription section with email input and privacy policy link",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "FAQ accordion with expandable answers",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Premium footer with logo, navigation, contact info, social media icons",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Shop page with product grid, category filtering, price slider, sorting, live search",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Product detail modal with zoomable image, description, quantity selector, add to cart",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "About Us page with brand story, village imagery, mission statement",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Contact page with validated form, success/error messages, clickable contact info",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-16",
+      "summary": "Cart sidebar with localStorage persistence, quantity controls, price breakdown, promo code input",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Checkout page UI with billing form, order summary, payment options, confirmation popup",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Custom 404 page with cow illustration, search bar, sitemap, popular products, mini-game",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Dark mode toggle with localStorage persistence",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Scroll animations using Intersection Observer API",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-21",
+      "summary": "Back-to-top button with smooth scroll",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-22",
+      "summary": "Loading skeleton shimmer for async content",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-23",
+      "summary": "Performance optimization: WebP images, lazy loading, responsive images with srcset",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-24",
+      "summary": "Accessibility features: semantic HTML, ARIA roles, keyboard navigation, high contrast",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-25",
+      "summary": "Implement backend product catalog system storing five organic products: Pure A2 Cow Ghee, Neyyodialu, Pindodalu, Organic Honey, and Turmeric Powder. Each product must include name, category, price, description, image filename, and featured status fields.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-26",
+      "summary": "Create backend cart management system supporting add item, update quantity, remove item, and clear cart operations. Cart must persist user sessions and calculate subtotal, tax, delivery fee, and total.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-27",
+      "summary": "Implement backend contact form submission handler that stores name, email, and message with timestamp. Include query methods to retrieve submissions.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-28",
+      "summary": "Build backend newsletter subscription system that stores email addresses with subscription timestamp and prevents duplicate subscriptions.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-56",
+      "summary": "Optimize performance: use WebP image format with fallbacks, implement lazy loading for images below the fold, use responsive images with srcset attributes, compress and optimize all assets, and organize code into modular JavaScript files.",
+      "reqIds": [
+        "REQ-32"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Levea Organics",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

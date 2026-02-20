@@ -1,0 +1,549 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-19T15:56:45.408Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 33,
+    "implemented": 28,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Implement backend product catalog system storing five organic products: Pure A2 Cow Ghee, Neyyodialu, Pindodalu, Organic Honey, and Turmeric Powder. Each product must include name, category, price, description, image filename, and featured status fields.",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-10",
+        "summary": "Build Home page Why Choose Us section with comparison layout highlighting traditional methods, organic ingredients, and sustainability practices.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/WhyChooseUs.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/WhyChooseUs.tsx"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Create Home page customer testimonials carousel slider displaying star ratings, customer names, photos, and quotes. Implement smooth auto-advance and manual navigation controls.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Testimonials.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Testimonials.tsx"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Design Home page Instagram gallery section with grid layout of sample product images. Implement click-to-enlarge lightbox functionality.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/InstagramGallery.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/InstagramGallery.tsx"
+        ]
+      },
+      {
+        "id": "REQ-13",
+        "summary": "Build Home page newsletter subscription section with email input field, subscribe button, and privacy policy link. Implement form validation and display success/error messages after submission.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Newsletter.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Newsletter.tsx"
+        ]
+      },
+      {
+        "id": "REQ-14",
+        "summary": "Create Home page FAQ accordion section with expandable/collapsible answers. Implement smooth expand/collapse animations and ensure only one FAQ is open at a time.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/FAQ.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/FAQ.tsx"
+        ]
+      },
+      {
+        "id": "REQ-15",
+        "summary": "Design premium footer section including Levea Organics logo, copyright notice, navigation links, contact information (phone, email), and social media icons with hover animations. Footer must be consistent across all pages.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Footer.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Footer.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-16",
+        "summary": "Build Shop page with responsive product grid displaying all available products. Implement category filtering with checkboxes or buttons, price range slider, and sorting options (Price: Low to High, Price: High to Low, Newest).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Shop.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Shop.tsx"
+        ]
+      },
+      {
+        "id": "REQ-17",
+        "summary": "Create Shop page live search functionality with instant filtering as user types. Search should match product names and descriptions.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Shop.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Shop.tsx"
+        ]
+      },
+      {
+        "id": "REQ-18",
+        "summary": "Implement Shop page wishlist toggle UI (heart icon) on each product card. Wishlist state must persist in localStorage.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ProductCard.tsx",
+          "frontend/src/hooks/useWishlist.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ProductCard.tsx",
+          "frontend/src/hooks/useWishlist.ts"
+        ]
+      },
+      {
+        "id": "REQ-19",
+        "summary": "Build product detail modal with high-resolution zoomable product image, product name, price, detailed description, quantity selector with increment/decrement buttons, and 'Add to Cart' button. Modal must open with smooth fade animation and include close button.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ProductDetailModal.tsx",
+          "frontend/src/components/ProductCard.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ProductDetailModal.tsx",
+          "frontend/src/components/ProductCard.tsx"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Create backend cart management system supporting add item, update quantity, remove item, and clear cart operations. Cart must persist user sessions and calculate subtotal, tax, delivery fee, and total.",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-20",
+        "summary": "Create About Us page featuring Levea Organics brand story, village imagery, mission statement, and optional team section. Page must reflect premium organic brand aesthetic.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/About.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/About.tsx"
+        ]
+      },
+      {
+        "id": "REQ-21",
+        "summary": "Build Contact page with form including name, email, and message fields. Implement client-side validation, display success message on successful submission, and show error messages for validation failures. Include clickable phone and email contact information.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Contact.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Contact.tsx"
+        ]
+      },
+      {
+        "id": "REQ-22",
+        "summary": "Implement cart sidebar that slides in from right side displaying product thumbnails, names, quantity controls (increment/decrement), remove buttons, and price breakdown (subtotal, tax, delivery fee, total). Include promo code input field (UI only) and 'Checkout' button. Cart state must persist in localStorage.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/CartSidebar.tsx",
+          "frontend/src/context/CartContext.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/CartSidebar.tsx",
+          "frontend/src/context/CartContext.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-23",
+        "summary": "Create Checkout page UI with billing details form (name, address, phone, email), order summary section, and payment method selection (COD, UPI, Card - UI only). Display order confirmation popup on 'Place Order' button click.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/Checkout.tsx",
+          "frontend/src/components/OrderConfirmation.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/Checkout.tsx",
+          "frontend/src/components/OrderConfirmation.tsx"
+        ]
+      },
+      {
+        "id": "REQ-24",
+        "summary": "Design custom 404 error page with cartoon cow illustration, friendly playful error message, search bar, sitemap link, popular products section, and optional mini-game ('Find the Ingredient' with discount message).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/NotFound.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/NotFound.tsx"
+        ]
+      },
+      {
+        "id": "REQ-25",
+        "summary": "Implement dark mode toggle button that switches between light and dark color schemes. Dark mode preference must persist in localStorage. Update all pages and components to support both themes with appropriate color adjustments.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/context/ThemeContext.tsx",
+          "frontend/src/components/DarkModeToggle.tsx",
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/context/ThemeContext.tsx",
+          "frontend/src/components/DarkModeToggle.tsx",
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-26",
+        "summary": "Implement scroll animations using Intersection Observer API for Home page sections (trust badges, featured products, testimonials, etc.). Elements should fade in and slide up as they enter viewport.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/hooks/useIntersectionObserver.ts",
+          "frontend/src/pages/Home.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/hooks/useIntersectionObserver.ts",
+          "frontend/src/pages/Home.tsx"
+        ]
+      },
+      {
+        "id": "REQ-27",
+        "summary": "Create back-to-top button that appears after scrolling down 300px. Button must smoothly scroll page to top on click and include fade-in/fade-out animation.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/BackToTop.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/BackToTop.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-28",
+        "summary": "Implement loading skeleton shimmer effect for product grids and content sections during data fetch. Skeleton must match the layout of actual content.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ProductCardSkeleton.tsx",
+          "frontend/src/components/ProductGrid.tsx",
+          "frontend/src/pages/Shop.tsx",
+          "frontend/src/components/FeaturedProducts.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ProductCardSkeleton.tsx",
+          "frontend/src/pages/Shop.tsx",
+          "frontend/src/components/FeaturedProducts.tsx"
+        ]
+      },
+      {
+        "id": "REQ-29",
+        "summary": "Apply comprehensive design system across all pages: Forest Green (#2F5D50), Brown (#8B5E3C), Cream (#F8F6F0), Soft Gold accents for colors; Playfair Display for headings and Poppins for body text; 8px spacing scale; soft shadows; rounded corners; glassmorphism effects where appropriate; smooth hover animations; button hover scale effects; card hover elevation with shadows; and elegant fade transitions.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "summary": "Implement backend contact form submission handler that stores name, email, and message with timestamp. Include query methods to retrieve submissions.",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-30",
+        "summary": "Ensure full mobile responsiveness for all pages using mobile-first design approach and CSS media queries. Test layouts on mobile (320px-767px), tablet (768px-1023px), and desktop (1024px+) breakpoints.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Navbar.tsx",
+          "frontend/src/pages/Home.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Navbar.tsx",
+          "frontend/src/pages/Home.tsx"
+        ]
+      },
+      {
+        "id": "REQ-31",
+        "summary": "Implement accessibility features: semantic HTML5 elements, meta tags (title, description, viewport), proper alt text for all images, ARIA roles for interactive components, keyboard navigation support, and high color contrast compliance (WCAG AA minimum).",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/index.html"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/index.html"
+        ]
+      },
+      {
+        "id": "REQ-32",
+        "summary": "Optimize performance: use WebP image format with fallbacks, implement lazy loading for images below the fold, use responsive images with srcset attributes, compress and optimize all assets, and organize code into modular JavaScript files.",
+        "status": "missing",
+        "plannedFiles": [
+          "frontend/src/components/LazyImage.tsx"
+        ],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-33",
+        "summary": "Render all generated product images, hero images, trust badge icons, testimonial photos, Instagram gallery images, cow illustration, and brand logo as static assets from frontend/public/assets/generated directory. Images must be loaded directly in frontend components without backend routing.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/utils/imageAssets.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/utils/imageAssets.ts"
+        ]
+      },
+      {
+        "id": "REQ-4",
+        "summary": "Build backend newsletter subscription system that stores email addresses with subscription timestamp and prevents duplicate subscriptions.",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-5",
+        "summary": "Create sticky transparent navbar that transitions to solid Forest Green (#2F5D50) background on scroll. Include Levea Organics logo, navigation links (Home, Shop, About, Contact) with active page highlighting, cart icon with live item count badge, and mobile hamburger menu with slide-in drawer.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/Navbar.tsx",
+          "frontend/src/hooks/useScrollPosition.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/Navbar.tsx",
+          "frontend/src/hooks/useScrollPosition.ts"
+        ]
+      },
+      {
+        "id": "REQ-6",
+        "summary": "Design Home page hero section with full-width gradient background (Forest Green #2F5D50 to Cream #F8F6F0), high-quality hero product image, value proposition headline, subheadline, primary 'Shop Now' CTA button, secondary 'Learn More' CTA button, and subtle parallax scroll effect.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/HeroSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/HeroSection.tsx"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Build Home page trust badges section displaying four badges: '100% Natural', 'No Chemicals', 'Farm Fresh', and 'Lab Tested'. Each badge must include an icon and descriptive text in a grid layout.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/TrustBadges.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/TrustBadges.tsx"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Create Home page Featured/Best Sellers section with responsive grid of 4-6 product cards. Each card must display product image, name, price, and 'Add to Cart' button with hover elevation effect and soft shadow. Include 'View All' button linking to Shop page.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/FeaturedProducts.tsx",
+          "frontend/src/components/ProductCard.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/FeaturedProducts.tsx",
+          "frontend/src/components/ProductCard.tsx"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Design Home page Traditional Bilona Process section with interactive timeline UI showing four stages: Milk → Curd → Butter → Ghee. Implement hover effects on each stage to reveal additional details.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/BilonaProcess.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/BilonaProcess.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/authorization/MixinAuthorization.mo",
+    "backend/authorization/access-control.mo",
+    "backend/blob-storage/Mixin.mo",
+    "backend/blob-storage/Storage.mo",
+    "backend/main.mo",
+    "build-request.json",
+    "build-template/Dockerfile",
+    "build-template/LICENSE",
+    "build-template/README.md",
+    "build-template/deploy.sh",
+    "build-template/icp.yaml",
+    "build-template/package.json",
+    "build-template/pnpm-lock.yaml",
+    "build-template/pnpm-workspace.yaml",
+    "build-template/scripts/prune-unused-images.js",
+    "build-template/scripts/resize-images.js",
+    "build-template/src/backend/canister.yaml",
+    "build-template/src/backend/system-idl/aaaaa-aa.did",
+    "build-template/src/frontend/canister.yaml",
+    "build-template/src/frontend/components.json",
+    "build-template/src/frontend/env.json",
+    "build-template/src/frontend/eslint-rules/no-bigint-in-query-keys.js",
+    "build-template/src/frontend/eslint-rules/require-internet-identity-provider.js",
+    "build-template/src/frontend/eslint.config.js",
+    "build-template/src/frontend/package.json",
+    "build-template/src/frontend/postcss.config.js",
+    "build-template/src/frontend/src/components/ui/accordion.tsx",
+    "build-template/src/frontend/src/components/ui/alert-dialog.tsx",
+    "build-template/src/frontend/src/components/ui/alert.tsx",
+    "build-template/src/frontend/src/components/ui/aspect-ratio.tsx",
+    "build-template/src/frontend/src/components/ui/avatar.tsx",
+    "build-template/src/frontend/src/components/ui/badge.tsx",
+    "build-template/src/frontend/src/components/ui/breadcrumb.tsx",
+    "build-template/src/frontend/src/components/ui/button.tsx",
+    "build-template/src/frontend/src/components/ui/calendar.tsx",
+    "build-template/src/frontend/src/components/ui/card.tsx",
+    "build-template/src/frontend/src/components/ui/carousel.tsx",
+    "build-template/src/frontend/src/components/ui/chart.tsx",
+    "build-template/src/frontend/src/components/ui/checkbox.tsx",
+    "build-template/src/frontend/src/components/ui/collapsible.tsx",
+    "build-template/src/frontend/src/components/ui/command.tsx",
+    "build-template/src/frontend/src/components/ui/context-menu.tsx",
+    "build-template/src/frontend/src/components/ui/dialog.tsx",
+    "build-template/src/frontend/src/components/ui/drawer.tsx",
+    "build-template/src/frontend/src/components/ui/dropdown-menu.tsx",
+    "build-template/src/frontend/src/components/ui/form.tsx",
+    "build-template/src/frontend/src/components/ui/hover-card.tsx",
+    "build-template/src/frontend/src/components/ui/input-otp.tsx",
+    "build-template/src/frontend/src/components/ui/input.tsx",
+    "build-template/src/frontend/src/components/ui/label.tsx",
+    "build-template/src/frontend/src/components/ui/menubar.tsx",
+    "build-template/src/frontend/src/components/ui/navigation-menu.tsx",
+    "build-template/src/frontend/src/components/ui/pagination.tsx",
+    "build-template/src/frontend/src/components/ui/popover.tsx",
+    "build-template/src/frontend/src/components/ui/progress.tsx",
+    "build-template/src/frontend/src/components/ui/radio-group.tsx",
+    "build-template/src/frontend/src/components/ui/resizable.tsx",
+    "build-template/src/frontend/src/components/ui/scroll-area.tsx",
+    "build-template/src/frontend/src/components/ui/select.tsx",
+    "build-template/src/frontend/src/components/ui/separator.tsx",
+    "build-template/src/frontend/src/components/ui/sheet.tsx",
+    "build-template/src/frontend/src/components/ui/sidebar.tsx",
+    "build-template/src/frontend/src/components/ui/skeleton.tsx",
+    "build-template/src/frontend/src/components/ui/slider.tsx",
+    "build-template/src/frontend/src/components/ui/sonner.tsx",
+    "build-template/src/frontend/src/components/ui/switch.tsx",
+    "build-template/src/frontend/src/components/ui/table.tsx",
+    "build-template/src/frontend/src/components/ui/tabs.tsx",
+    "build-template/src/frontend/src/components/ui/textarea.tsx",
+    "build-template/src/frontend/src/components/ui/toggle-group.tsx",
+    "build-template/src/frontend/src/components/ui/toggle.tsx",
+    "build-template/src/frontend/src/components/ui/tooltip.tsx",
+    "build-template/src/frontend/src/hooks/use-mobile.tsx",
+    "build-template/src/frontend/src/lib/utils.ts",
+    "build-template/src/frontend/tsconfig.json",
+    "build-template/src/frontend/vite.config.js",
+    "build-template/tsconfig.json",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/public/assets/generated/hero-ghee.dim_1920x800.png",
+    "frontend/public/assets/generated/icon-farm-fresh.dim_64x64.png",
+    "frontend/public/assets/generated/icon-lab-tested.dim_64x64.png",
+    "frontend/public/assets/generated/icon-natural.dim_64x64.png",
+    "frontend/public/assets/generated/icon-no-chemicals.dim_64x64.png",
+    "frontend/public/assets/generated/logo.dim_400x100.png",
+    "frontend/public/assets/generated/process-butter.dim_300x300.png",
+    "frontend/public/assets/generated/process-curd.dim_300x300.png",
+    "frontend/public/assets/generated/process-ghee.dim_300x300.png",
+    "frontend/public/assets/generated/process-milk.dim_300x300.png",
+    "frontend/public/assets/generated/product-ghee.dim_600x600.png",
+    "frontend/public/assets/generated/product-honey.dim_600x600.png",
+    "frontend/public/assets/generated/product-neyyodialu.dim_600x600.png",
+    "frontend/public/assets/generated/product-pindodalu.dim_600x600.png",
+    "frontend/public/assets/generated/product-turmeric.dim_600x600.png",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/BackToTop.tsx",
+    "frontend/src/components/BilonaProcess.tsx",
+    "frontend/src/components/CartSidebar.tsx",
+    "frontend/src/components/DarkModeToggle.tsx",
+    "frontend/src/components/FAQ.tsx",
+    "frontend/src/components/FeaturedProducts.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/HeroSection.tsx",
+    "frontend/src/components/InstagramGallery.tsx",
+    "frontend/src/components/Layout.tsx",
+    "frontend/src/components/Navbar.tsx",
+    "frontend/src/components/Newsletter.tsx",
+    "frontend/src/components/OrderConfirmation.tsx",
+    "frontend/src/components/ProductCard.tsx",
+    "frontend/src/components/ProductCardSkeleton.tsx",
+    "frontend/src/components/ProductDetailModal.tsx",
+    "frontend/src/components/Testimonials.tsx",
+    "frontend/src/components/TrustBadges.tsx",
+    "frontend/src/components/WhyChooseUs.tsx",
+    "frontend/src/config.ts",
+    "frontend/src/context/CartContext.tsx",
+    "frontend/src/context/ThemeContext.tsx",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useIntersectionObserver.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/hooks/useScrollPosition.ts",
+    "frontend/src/hooks/useWishlist.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/About.tsx",
+    "frontend/src/pages/Checkout.tsx",
+    "frontend/src/pages/Contact.tsx",
+    "frontend/src/pages/Home.tsx",
+    "frontend/src/pages/NotFound.tsx",
+    "frontend/src/pages/Shop.tsx",
+    "frontend/src/ui-summary.json",
+    "frontend/src/utils/StorageClient.ts",
+    "frontend/src/utils/imageAssets.ts",
+    "frontend/src/utils/urlParams.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

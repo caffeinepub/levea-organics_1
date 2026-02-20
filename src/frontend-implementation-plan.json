@@ -1,0 +1,605 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Levea Organics Premium E-Commerce Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "summary": "Create responsive navbar with scroll-based transparency, cart badge, and mobile menu",
+      "acceptanceCriteria": [
+        "Navbar is transparent at page top and solid on scroll",
+        "Active page is visually highlighted in navigation",
+        "Cart icon displays current item count",
+        "Mobile menu opens with smooth animation and closes on link click",
+        "Navbar is fully responsive on mobile, tablet, and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "create",
+          "description": "Create sticky navbar component with scroll detection hook, transparent-to-solid transition on scroll threshold, logo rendering from frontend/public/assets/generated/logo.dim_400x100.png, navigation links for Home/Shop/About/Contact with active page highlighting, cart icon with live item count badge from cart context, and mobile hamburger menu with slide-in drawer animation."
+        },
+        {
+          "path": "frontend/src/hooks/useScrollPosition.ts",
+          "operation": "create",
+          "description": "Create custom hook to track window scroll position and return boolean indicating if scrolled past threshold (e.g., 50px) for navbar background transition."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Design hero section with gradient background, CTAs, and parallax effect",
+      "acceptanceCriteria": [
+        "Hero section spans full viewport width",
+        "Gradient background renders correctly",
+        "Both CTA buttons are functional and styled with hover animations",
+        "Parallax effect works smoothly on scroll",
+        "Hero is responsive on all screen sizes"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create hero section component with full-width gradient background (Forest Green #2F5D50 to Cream #F8F6F0), high-quality hero image from frontend/public/assets/generated/hero-ghee.dim_1920x800.png with proper responsive sizing, value proposition headline and subheadline with Playfair Display typography, primary 'Shop Now' CTA linking to /shop, secondary 'Learn More' CTA linking to /about, and subtle parallax scroll effect using transform and scroll position."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Build trust badges section with icons and descriptions",
+      "acceptanceCriteria": [
+        "All four trust badges are displayed",
+        "Icons and text are clearly visible",
+        "Grid layout is responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/TrustBadges.tsx",
+          "operation": "create",
+          "description": "Create trust badges section component displaying four badges in responsive grid layout: '100% Natural' using frontend/public/assets/generated/icon-natural.dim_64x64.png, 'No Chemicals' using frontend/public/assets/generated/icon-no-chemicals.dim_64x64.png, 'Farm Fresh' using frontend/public/assets/generated/icon-farm-fresh.dim_64x64.png, and 'Lab Tested' using frontend/public/assets/generated/icon-lab-tested.dim_64x64.png. Each badge includes icon and descriptive text with proper spacing and alignment."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Create Featured Products section with product cards and hover effects",
+      "acceptanceCriteria": [
+        "Product cards display all required information",
+        "Cards have hover animation with elevation and shadow",
+        "Add to Cart buttons are functional",
+        "View All button navigates to Shop page",
+        "Grid is responsive across devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/FeaturedProducts.tsx",
+          "operation": "create",
+          "description": "Create featured products section component that fetches featured products from backend using getFeaturedProducts, displays them in responsive grid (1 col mobile, 2 cols tablet, 3-4 cols desktop), renders ProductCard for each item, and includes 'View All' button linking to /shop."
+        },
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "create",
+          "description": "Create reusable product card component displaying product image (from product.image field, which references frontend/public/assets/generated/product-*.dim_600x600.png files), product name with Playfair Display, price formatted as currency, and 'Add to Cart' button with hover scale effect and soft shadow elevation. Add to Cart button calls cart context method to add product."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Design Traditional Bilona Process timeline with hover effects",
+      "acceptanceCriteria": [
+        "Timeline displays all four process stages",
+        "Hover effects reveal stage details smoothly",
+        "Timeline is responsive on mobile devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BilonaProcess.tsx",
+          "operation": "create",
+          "description": "Create interactive timeline component showing four stages: Milk using frontend/public/assets/generated/process-milk.dim_300x300.png, Curd using frontend/public/assets/generated/process-curd.dim_300x300.png, Butter using frontend/public/assets/generated/process-butter.dim_300x300.png, and Ghee using frontend/public/assets/generated/process-ghee.dim_300x300.png. Implement hover effects that reveal additional details for each stage with smooth transitions. Timeline should adapt to vertical layout on mobile."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Build Why Choose Us comparison section",
+      "acceptanceCriteria": [
+        "Comparison layout is clear and visually appealing",
+        "All three key points are highlighted",
+        "Section is responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhyChooseUs.tsx",
+          "operation": "create",
+          "description": "Create Why Choose Us section with comparison layout highlighting three key points: traditional methods, organic ingredients, and sustainability practices. Use responsive grid layout with icons or imagery, descriptive text, and Forest Green accent colors."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Create testimonials carousel with auto-advance and manual controls",
+      "acceptanceCriteria": [
+        "Carousel displays testimonials with all fields",
+        "Auto-advance works with configurable timing",
+        "Manual navigation buttons are functional",
+        "Carousel is touch-enabled on mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Testimonials.tsx",
+          "operation": "create",
+          "description": "Create testimonials carousel component displaying customer testimonials with star ratings, customer names, photos from frontend/public/assets/generated/testimonial-*.dim_100x100.png, and quotes. Implement auto-advance with configurable interval (5-7 seconds), manual navigation buttons (prev/next), touch/swipe support for mobile, and smooth slide transitions without external libraries."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Design Instagram gallery with lightbox functionality",
+      "acceptanceCriteria": [
+        "Instagram grid displays sample images",
+        "Lightbox opens on image click with smooth animation",
+        "Lightbox includes close button and navigation",
+        "Grid is responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/InstagramGallery.tsx",
+          "operation": "create",
+          "description": "Create Instagram gallery section with responsive grid layout displaying sample images from frontend/public/assets/generated/instagram-*.dim_400x400.png (6 images total). Implement click-to-enlarge lightbox with smooth fade animation, close button, keyboard navigation (arrow keys and escape), and mobile touch support without external libraries."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Build newsletter subscription section with validation and feedback",
+      "acceptanceCriteria": [
+        "Email validation prevents invalid submissions",
+        "Subscribe button triggers backend subscription",
+        "Success message appears on successful subscription",
+        "Error message displays for duplicate or failed subscriptions"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Newsletter.tsx",
+          "operation": "create",
+          "description": "Create newsletter subscription component with email input field, subscribe button, and privacy policy link. Implement client-side email validation, call backend subscribeToNewsletter method on submit, display success message on successful subscription, show error message for duplicate subscriptions or failures, and clear input after successful submission."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Create FAQ accordion with smooth animations",
+      "acceptanceCriteria": [
+        "FAQ items expand and collapse smoothly",
+        "Only one FAQ item is open at a time",
+        "Accordion is keyboard accessible"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/FAQ.tsx",
+          "operation": "create",
+          "description": "Create FAQ accordion component with expandable/collapsible items, smooth expand/collapse animations using CSS transitions, single-item-open-at-a-time behavior, and keyboard accessibility (Enter/Space to toggle, arrow keys to navigate). Use FAQ content relevant to organic products, shipping, and quality."
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Design premium footer consistent across all pages",
+      "acceptanceCriteria": [
+        "Footer displays all required elements",
+        "Social media icons have smooth hover animations",
+        "Footer is responsive on all devices",
+        "Footer appears consistently on all pages"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create footer component displaying Levea Organics logo from frontend/public/assets/generated/logo.dim_400x100.png, copyright notice, navigation links (Home, Shop, About, Contact), contact information (phone, email as clickable links), and social media icons (Instagram, Facebook, Twitter) from frontend/public/assets/generated/social-*.dim_32x32.png with hover scale animations. Use Forest Green background with Cream text for premium aesthetic."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render Footer component at the bottom of the app layout so it appears consistently on all pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Build Shop page with product grid, filtering, and sorting",
+      "acceptanceCriteria": [
+        "Product grid displays all products from backend",
+        "Category filters update grid in real-time",
+        "Price range slider filters products correctly",
+        "Sorting options reorder products as expected",
+        "Grid is responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Shop.tsx",
+          "operation": "create",
+          "description": "Create Shop page component that fetches all products using getProducts backend method, displays them in responsive grid, implements category filtering with checkboxes/buttons, price range slider using native input range, sorting dropdown (Price: Low to High, High to Low, Newest), and real-time filtering/sorting logic. Use ProductCard component for each product. Include loading skeleton during fetch."
+        }
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "summary": "Create live search functionality for products",
+      "acceptanceCriteria": [
+        "Search input filters products in real-time",
+        "Search matches both product names and descriptions",
+        "No results message displays when no matches found"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Shop.tsx",
+          "operation": "modify",
+          "description": "Add search input field to Shop page that filters products in real-time as user types, matching against product names and descriptions (case-insensitive). Display 'No results found' message when search returns no matches."
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Implement wishlist toggle with localStorage persistence",
+      "acceptanceCriteria": [
+        "Heart icon toggles between filled and outlined states",
+        "Wishlist state persists across page refreshes",
+        "Visual feedback on wishlist toggle"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "modify",
+          "description": "Add wishlist heart icon toggle to ProductCard component that switches between filled and outlined states on click, persists wishlist state in localStorage using product ID as key, and provides visual feedback (scale animation) on toggle."
+        },
+        {
+          "path": "frontend/src/hooks/useWishlist.ts",
+          "operation": "create",
+          "description": "Create custom hook to manage wishlist state with localStorage persistence, providing methods to add/remove items, check if item is in wishlist, and get all wishlist items."
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Build product detail modal with zoom and quantity selector",
+      "acceptanceCriteria": [
+        "Modal opens with fade animation when product is clicked",
+        "Image zoom functionality works on hover or click",
+        "Quantity selector updates correctly",
+        "Add to Cart button adds product with selected quantity",
+        "Modal closes on close button click or outside click"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProductDetailModal.tsx",
+          "operation": "create",
+          "description": "Create product detail modal component displaying high-resolution product image with zoom functionality (CSS transform on hover or click), product name, price, detailed description, quantity selector with increment/decrement buttons (min 1), and 'Add to Cart' button that adds selected quantity to cart. Modal opens with fade animation and includes close button and outside-click-to-close functionality."
+        },
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "modify",
+          "description": "Add onClick handler to ProductCard that opens ProductDetailModal with the clicked product's details."
+        }
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "summary": "Create About Us page with brand story and imagery",
+      "acceptanceCriteria": [
+        "Brand story is prominently displayed",
+        "Village imagery is integrated throughout",
+        "Mission statement is clearly visible",
+        "Page follows design system colors and typography"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/About.tsx",
+          "operation": "create",
+          "description": "Create About Us page featuring Levea Organics brand story section, village landscape imagery from frontend/public/assets/generated/village-scene.dim_1200x600.png, mission statement prominently displayed, and optional team section. Use Playfair Display for headings, Poppins for body text, Forest Green and Cream color scheme, and premium organic aesthetic throughout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "summary": "Build Contact page with validated form and clickable contact info",
+      "acceptanceCriteria": [
+        "Form validates all required fields before submission",
+        "Success message appears after backend confirms submission",
+        "Error messages display for invalid inputs",
+        "Phone and email are clickable links",
+        "Form clears after successful submission"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "create",
+          "description": "Create Contact page with form including name, email, and message fields with client-side validation (required fields, email format). Submit form using submitContactForm backend method, display success message on successful submission, show error messages for validation failures or backend errors, clear form after success, and include clickable phone (tel: link) and email (mailto: link) contact information."
+        }
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "summary": "Implement cart sidebar with quantity controls and price breakdown",
+      "acceptanceCriteria": [
+        "Cart sidebar slides in smoothly when opened",
+        "All cart items display with correct information",
+        "Quantity controls update cart and price breakdown",
+        "Remove button deletes items from cart",
+        "Price breakdown calculates correctly",
+        "Cart state persists across page refreshes via localStorage",
+        "Checkout button navigates to checkout page"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CartSidebar.tsx",
+          "operation": "create",
+          "description": "Create cart sidebar component that slides in from right when opened, displays cart items with product thumbnails, names, quantity controls (increment/decrement buttons), remove buttons, and price breakdown (subtotal, tax, delivery fee, total) fetched from calculateCartTotals backend method. Include promo code input field (UI only, not functional), and 'Checkout' button linking to /checkout. Sidebar should close on overlay click or close button."
+        },
+        {
+          "path": "frontend/src/context/CartContext.tsx",
+          "operation": "create",
+          "description": "Create cart context provider managing cart state with localStorage persistence, providing methods to add/update/remove items, fetch cart from backend (getCart), calculate totals (calculateCartTotals), clear cart, and expose cart open/close state for sidebar. Sync with backend cart operations (addToCart, clearCart) when user is authenticated."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap app with CartContext provider and render CartSidebar component so it's accessible from all pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "summary": "Create Checkout page with billing form and order confirmation",
+      "acceptanceCriteria": [
+        "Billing form validates all required fields",
+        "Order summary displays cart items and total",
+        "Payment method selection is functional",
+        "Order confirmation popup appears with success message",
+        "Checkout page is fully responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Checkout.tsx",
+          "operation": "create",
+          "description": "Create Checkout page with billing details form (name, address, phone, email) with validation, order summary section displaying cart items and totals from cart context, payment method selection radio buttons (COD, UPI, Card - UI only, not functional), and 'Place Order' button that validates form and displays order confirmation popup with success message. Clear cart after successful order placement."
+        },
+        {
+          "path": "frontend/src/components/OrderConfirmation.tsx",
+          "operation": "create",
+          "description": "Create order confirmation popup/modal component displaying success message, order summary, and 'Continue Shopping' button linking to /shop. Popup should have smooth fade animation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "summary": "Design custom 404 page with illustration and mini-game",
+      "acceptanceCriteria": [
+        "404 page displays cow illustration and friendly message",
+        "Search bar is functional",
+        "Sitemap link navigates to home or site map",
+        "Popular products section displays featured items",
+        "Mini-game is interactive and displays discount message on completion"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/NotFound.tsx",
+          "operation": "create",
+          "description": "Create custom 404 error page with cartoon cow illustration from frontend/public/assets/generated/cow-404.dim_600x600.png, friendly playful error message, search bar that redirects to /shop with search query, sitemap link to home page, popular products section fetching featured products using getFeaturedProducts, and optional mini-game ('Find the Ingredient' with hidden clickable ingredients that display discount message on completion)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-25",
+      "summary": "Implement dark mode toggle with localStorage persistence",
+      "acceptanceCriteria": [
+        "Toggle button switches themes instantly",
+        "Dark mode preference persists across sessions",
+        "All pages and components render correctly in both themes",
+        "Color contrast remains accessible in dark mode"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/context/ThemeContext.tsx",
+          "operation": "create",
+          "description": "Create theme context provider managing dark mode state with localStorage persistence. Provide toggle method and current theme value. Apply theme by adding/removing 'dark' class to document root element."
+        },
+        {
+          "path": "frontend/src/components/DarkModeToggle.tsx",
+          "operation": "create",
+          "description": "Create dark mode toggle button component (sun/moon icon) that calls theme context toggle method. Include smooth transition animation between icons."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add dark mode color variable definitions using CSS custom properties and Tailwind dark mode variants. Define dark theme colors: dark background (#1a1a1a), dark Forest Green (#234238), lighter text colors for readability. Update existing color variables to support both light and dark themes."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Enable dark mode with 'class' strategy in Tailwind config to support dark: variants throughout the application."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap app with ThemeContext provider and add DarkModeToggle component to Navbar."
+        }
+      ]
+    },
+    {
+      "id": "REQ-26",
+      "summary": "Implement scroll animations for Home page sections",
+      "acceptanceCriteria": [
+        "Sections animate smoothly when scrolled into view",
+        "Animations trigger only once per element",
+        "Animations are performant without jank"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useIntersectionObserver.ts",
+          "operation": "create",
+          "description": "Create custom hook using Intersection Observer API to detect when elements enter viewport. Return boolean indicating if element is visible and has been seen (for one-time animations)."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Apply useIntersectionObserver hook to Home page sections (TrustBadges, FeaturedProducts, BilonaProcess, Testimonials, etc.) to add fade-in and slide-up animations when sections enter viewport. Use CSS transitions for smooth animations."
+        }
+      ]
+    },
+    {
+      "id": "REQ-27",
+      "summary": "Create back-to-top button with smooth scroll",
+      "acceptanceCriteria": [
+        "Button appears after scrolling threshold",
+        "Button fades in and out smoothly",
+        "Click scrolls page to top with smooth animation",
+        "Button is fixed and positioned consistently"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BackToTop.tsx",
+          "operation": "create",
+          "description": "Create back-to-top button component that appears with fade animation after scrolling down 300px (using scroll position hook), positioned fixed in bottom-right corner, and smoothly scrolls page to top on click using window.scrollTo with smooth behavior."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render BackToTop component so it's available on all pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-28",
+      "summary": "Implement loading skeleton shimmer effect for async content",
+      "acceptanceCriteria": [
+        "Skeleton displays during async data loading",
+        "Shimmer animation is smooth and visually appealing",
+        "Skeleton layout matches loaded content structure"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProductCardSkeleton.tsx",
+          "operation": "create",
+          "description": "Create product card skeleton component matching ProductCard layout with shimmer animation using CSS gradient animation. Include placeholder rectangles for image, title, price, and button."
+        },
+        {
+          "path": "frontend/src/components/ProductGrid.tsx",
+          "operation": "create",
+          "description": "Create reusable product grid component that displays ProductCard items when loaded or ProductCardSkeleton components during loading state. Accept loading prop and products array."
+        },
+        {
+          "path": "frontend/src/pages/Shop.tsx",
+          "operation": "modify",
+          "description": "Use ProductGrid component in Shop page, passing loading state from products query to display skeletons during data fetch."
+        },
+        {
+          "path": "frontend/src/components/FeaturedProducts.tsx",
+          "operation": "modify",
+          "description": "Add ProductCardSkeleton components to FeaturedProducts section during loading state before featured products are fetched."
+        }
+      ]
+    },
+    {
+      "id": "REQ-29",
+      "summary": "Apply comprehensive design system across all pages",
+      "acceptanceCriteria": [
+        "Color palette is consistent across all pages",
+        "Typography uses specified Google Fonts",
+        "Spacing follows 8px scale (8, 16, 24, 32, etc.)",
+        "All interactive elements have hover animations",
+        "Design feels cohesive and premium"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define design system CSS custom properties: Forest Green (#2F5D50), Brown (#8B5E3C), Cream (#F8F6F0), Soft Gold accents. Import Google Fonts (Playfair Display for headings, Poppins for body). Set base typography styles with Poppins as default font family. Define utility classes for soft shadows, rounded corners, and glassmorphism effects."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom colors (forestGreen, brown, cream, softGold), font families (playfair, poppins), spacing scale based on 8px increments, custom shadow utilities, and border radius values. Configure smooth transition defaults for all interactive elements."
+        }
+      ]
+    },
+    {
+      "id": "REQ-30",
+      "summary": "Ensure full mobile responsiveness with mobile-first approach",
+      "acceptanceCriteria": [
+        "All pages render correctly on mobile devices",
+        "Navigation switches to hamburger menu on mobile",
+        "Product grids adjust column count based on screen size",
+        "Forms and inputs are touch-friendly",
+        "No horizontal scrolling on any device"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "modify",
+          "description": "Ensure Navbar uses mobile-first responsive design: hamburger menu on mobile (< 768px), full navigation on desktop. Test breakpoints for mobile (320px-767px), tablet (768px-1023px), and desktop (1024px+)."
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "create",
+          "description": "Create Home page component assembling all home sections (HeroSection, TrustBadges, FeaturedProducts, BilonaProcess, WhyChooseUs, Testimonials, InstagramGallery, Newsletter, FAQ) in proper order with mobile-first responsive layout. Use container padding and max-width for content areas."
+        }
+      ]
+    },
+    {
+      "id": "REQ-31",
+      "summary": "Implement accessibility features for WCAG AA compliance",
+      "acceptanceCriteria": [
+        "All images have descriptive alt text",
+        "Interactive elements are keyboard accessible",
+        "ARIA labels are present where needed",
+        "Color contrast meets WCAG AA standards",
+        "Page structure uses semantic HTML"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Ensure App component uses semantic HTML5 structure with proper header, main, and footer elements. Add skip-to-content link for keyboard navigation. Set up React Router with routes for Home (/), Shop (/shop), About (/about), Contact (/contact), Checkout (/checkout), and NotFound (*)."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Add comprehensive meta tags: title ('Levea Organics - Premium Organic Products'), description, viewport, Open Graph tags for social sharing. Ensure lang attribute is set on html element."
+        }
+      ]
+    },
+    {
+      "id": "REQ-32",
+      "summary": "Optimize performance with lazy loading and responsive images",
+      "acceptanceCriteria": [
+        "Images are served in WebP format where supported",
+        "Below-fold images load lazily",
+        "Responsive images use srcset for different screen sizes",
+        "JavaScript is modular and organized"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/LazyImage.tsx",
+          "operation": "create",
+          "description": "Create LazyImage component wrapper that implements native lazy loading with loading='lazy' attribute, adds intersection observer for better control, and provides placeholder shimmer during load. Component should accept src, alt, and className props."
+        }
+      ]
+    },
+    {
+      "id": "REQ-33",
+      "summary": "Render all generated images as static assets from frontend directory",
+      "acceptanceCriteria": [
+        "All generated images are referenced from frontend/public/assets/generated",
+        "Images load correctly across all pages",
+        "No 404 errors for image assets"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/utils/imageAssets.ts",
+          "operation": "create",
+          "description": "Create utility module exporting constants for all generated image paths from frontend/public/assets/generated directory. Include: logo (logo.dim_400x100.png), hero image (hero-ghee.dim_1920x800.png), trust badge icons (icon-*.dim_64x64.png), product images (product-*.dim_600x600.png), process images (process-*.dim_300x300.png), testimonial photos (testimonial-*.dim_100x100.png), Instagram gallery images (instagram-*.dim_400x400.png), 404 cow illustration (cow-404.dim_600x600.png), village scene (village-scene.dim_1200x600.png), and social icons (social-*.dim_32x32.png). All paths should be prefixed with /assets/generated/."
+        }
+      ]
+    }
+  ]
+}
